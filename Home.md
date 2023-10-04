@@ -1,1 +1,1 @@
-Welcome to the BF.Annotation wiki!
+Добро пожаловать в официальную документацию библиотеки `BF.Annotation`.
